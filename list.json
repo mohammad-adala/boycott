@@ -1,0 +1,520 @@
+[
+  {
+    "name": "Apple",
+    "impact": "low",
+    "image": "apple.png",
+    "description": "Acquired several Israeli companies and conducts limited R&D activities in Israel focusing on semiconductor technologies. Apple matches worker donations to IDF and illegal settlements, employees allege although not confirmed.",
+    "country": "United States"
+  },
+  {
+    "name": "Cisco",
+    "impact": "high",
+    "image": "cisco.png",
+    "description": "The Company integrates platforms across networking, security, collaboration, applications and the cloud. Through its fully owned Israeli subsidiaries, Cisco Systems has a broad base of complicity with Israel's occupation economy, predominantly through the provision of services to the Israeli military.",
+    "country": "United States"
+  },
+  {
+    "name": "Dell",
+    "impact": "high",
+    "image": "dell.png",
+    "description": "Dell's products include personal computers and servers. In 2023, Dell Technologies won the Israeli Ministry of Defense's server tender, which is considered the largest server tender in Israel so far. The scope is USD 150 million for a period of two years, during which Dell will provide servers and maintenance to the Israeli military and the Israeli Ministry of Defense (IMOD).",
+    "country": "United States"
+  },
+  {
+    "name": "General Electric",
+    "impact": "medium",
+    "image": "ge.png",
+    "description": "A US-based publicly traded multinational conglomerate company active in the fields of power, renewable energy, aviation and healthcare. The company provides wind turbines and maintenance services to two large wind energy projects in the occupied Syrian Golan.",
+    "country": "United States"
+  },
+  {
+    "name": "Google (Alphabet)",
+    "impact": "medium",
+    "image": "google.png",
+    "description": "Google has established R&D centers in Israel, focusing primarily on search algorithms, advertising technologies, and security. In collaboration with Amazon, Google launched Project Nimbus in 2021 to provide cloud services to the Israeli government and military.",
+    "country": "United States"
+  },
+  {
+    "name": "HP",
+    "impact": "high",
+    "image": "hp.png",
+    "description": "HP has R&D centers in Kiryat Gat contributing to printing and computing technologies. HP was the sole provider of Itanium servers for the Aviv System, which is Israeli Administration of Border Crossings, Population and Immigration.",
+    "country": "United States"
+  },
+  {
+    "name": "IBM",
+    "impact": "medium",
+    "image": "ibm.png",
+    "description": "Has a strong R&D presence in Israel that focus on cloud, AI, and cybersecurity technologies and has acquired several Israeli tech companies.",
+    "country": "United States"
+  },
+  {
+    "name": "Intel",
+    "impact": "very high",
+    "image": "intel.png",
+    "description": "Has multiple facilities in Israel and has developed several of its chips at its Israeli R&D centers. Intel's Fab 28 plant producing 7 nm chips is based in Kiryat Gat. On 26 December 2023, Intel announced its largest investment to date—a $25 billion plan to construct a new chip factory in Israel.",
+    "country": "United States"
+  },
+  {
+    "name": "Micron",
+    "impact": "medium",
+    "image": "micron.png",
+    "description": "One of Micron's factories is based in Kiryat Gat which is founded just west of the ruins of an old Palestinian village.",
+    "country": "United States"
+  },
+  {
+    "name": "Microsoft",
+    "impact": "medium",
+    "image": "microsoft.png",
+    "description": "Acquired several Israeli startups and has a large R&D presence in the country specializes in cybersecurity and AI technologies. Microsoft has a history of deep engagement with the Israeli high-tech industry and close ties to the Israeli military.",
+    "country": "United States"
+  },
+  {
+    "name": "NVIDIA",
+    "impact": "medium",
+    "image": "nvidia.png",
+    "description": "NVIDIA's operations in Israel mainly involve AI and deep learning technologies. NVIDIA also acquired the Israeli company Mellanox Technologies. Nvidia recently raised $10 million for Israeli charities aiding war-affected civilians.",
+    "country": "United States"
+  },
+  {
+    "name": "Oracle",
+    "impact": "low",
+    "image": "oracle.png",
+    "description": "Acquired several Israeli companies and has a presence in Israel mainly through sales and support services.",
+    "country": "United States"
+  },
+  {
+    "name": "Qualcomm",
+    "impact": "low",
+    "image": "qualcomm.png",
+    "description": "Qualcomm operates R&D facilities in Israel focusing on wireless communication technologies.",
+    "country": "United States"
+  },
+  {
+    "name": "Siemens",
+    "impact": "high",
+    "image": "siemens.png",
+    "description": "Who Profits team documented Siemens traffic control systems on Road 5 and Road 443 in the occupied West Bank. In March 2018, Siemens and Israel Railways signed a USD 917 million contract for the delivery of 60 regional train sets.",
+    "country": "Germany"
+  },
+  {
+    "name": "Achva",
+    "impact": "medium",
+    "image": "achva.png",
+    "description": "An Israeli food company specializing in tahini, halva, and other similar products. Its products are distributed both domestically and internationally.",
+    "country": "Israel"
+  },
+  {
+    "name": "Carrefour",
+    "impact": "high",
+    "image": "carrefour.png",
+    "description": "On March 8, 2022, the Carrefour Group unveiled a franchise agreement in Israel, partnering with Electra Consumer Products and its subsidiary, Yenot Bitan. These entities are engaged in activities within the contentious Israeli settlements.",
+    "country": "France"
+  },
+  {
+    "name": "Coca Cola",
+    "impact": "high",
+    "image": "cocacola.png",
+    "description": "The Central Beverage Company, known as Coca-Cola Israel, is a private Israeli manufacturer and distributor of soft drinks, dairy products and alcoholic beverages. The company is the exclusive franchisee of The Coca-Cola Company in Israel.",
+    "country": "Israel"
+  },
+  {
+    "name": "Elite",
+    "impact": "medium",
+    "image": "no-logo.png",
+    "description": "A part of the Strauss Group, Elite has a significant presence in confectionery, chocolate, and coffee market in Israel.",
+    "country": "Israel"
+  },
+  {
+    "name": "McDonald's",
+    "impact": "low",
+    "image": "mcdonalds.png",
+    "description": "Has multiple restaurants in Israel and of one their largest investors donates large amounts to different causes in Israel. McDonald's also provided free meals to Israeli troops amid war with Hamas.",
+    "country": "United States"
+  },
+  {
+    "name": "Nestlé",
+    "impact": "high",
+    "image": "nestle.png",
+    "description": "Nestlé, a Swiss multinational, has a presence in Israel through its investment in Osem, a major Israeli food producer. This investment connects Nestlé to various local industries and markets.",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Osem",
+    "impact": "medium",
+    "image": "osem.png",
+    "description": "A subsidiary of Nestlé, Osem produces a wide range of food products and it is headquartered in Israel. It has various facilities located throughout Israel, producing goods consumed domestically and internationally.",
+    "country": "Israel"
+  },
+  {
+    "name": "Pepsi",
+    "impact": "medium",
+    "image": "pepsi.png",
+    "description": "In 2018, PepsiCo acquired SodaStream for US$3.2 billion, an Israel-based company. This acquisition have sparked reactions given the location of some of SodaStream's operations in disputed territories.",
+    "country": "United States"
+  },
+  {
+    "name": "Prigat",
+    "impact": "medium",
+    "image": "prigat.png",
+    "description": "Produces juice and juice products, owned by the Gan Shmuel Foods. It has operations based in Israel and exports to various countries.",
+    "country": "Israel"
+  },
+  {
+    "name": "Sabra",
+    "impact": "high",
+    "image": "sabra.png",
+    "description": "Sabra, a company known for its hummus and other food products, is partially owned by Strauss Group, an Israeli corporation. Critics argue that supporting Sabra indirectly contributes to the continuation of the conflict.",
+    "country": "Israel"
+  },
+  {
+    "name": "SodaStream",
+    "impact": "high",
+    "image": "sodastream.png",
+    "description": "An Israeli manufacturing company best known for its device for making carbonated water. It was acquired by PepsiCo, but the primary operations remain in Israel in disputed territories.",
+    "country": "Israel"
+  },
+  {
+    "name": "Starbucks",
+    "impact": "medium",
+    "image": "starbucks.png",
+    "description": "Howard Shultz is the largest private owner of Starbucks shares and is a staunch zionist who invests heavily in Israel's economy including a recent $1.7 Billion investment in cybersecurity startup Wiz.",
+    "country": "United States"
+  },
+  {
+    "name": "Strauss Group",
+    "impact": "high",
+    "image": "strauss.png",
+    "description": "An Israeli multinational food company, significant in dairy products and snacks, with a variety of partnerships and cooperations across Israel and globally.",
+    "country": "Israel"
+  },
+  {
+    "name": "Tara",
+    "impact": "medium",
+    "image": "no-logo.png",
+    "description": "A smaller dairy company compared to Tnuva but still has a significant presence in the Israeli market. Purchased by Coca Cola in 1997.",
+    "country": "Israel"
+  },
+  {
+    "name": "Tempo Beverages",
+    "impact": "medium",
+    "image": "tempo.png",
+    "description": "Produces a variety of alcoholic and non-alcoholic beverages. It has a significant presence in the Israeli beverage market.",
+    "country": "Israel"
+  },
+  {
+    "name": "Tnuva",
+    "impact": "high",
+    "image": "tnuva.png",
+    "description": "Tnuva is the largest food manufacturer in Israel; its sales account for 70% of the country's dairy market as well as sales of meat, eggs and packaged food.",
+    "country": "Israel"
+  },
+  {
+    "name": "Puma",
+    "impact": "very high",
+    "image": "puma.png",
+    "description": "Puma is complicit in supporting the Israel-Palestine conflict due to its sponsorship of the Israel Football Association (IFA). The IFA includes teams from Israeli settlements located in the occupied territories.",
+    "country": "Germany"
+  },
+  {
+    "name": "ZARA",
+    "impact": "high",
+    "image": "zara.png",
+    "description": "In 2022 Zara's franchise holder in Israel, Joey Schwebel, hosted an event for far-right politician Itamar Ben-Gvir, sparking public outrage and calls for boycotts.",
+    "country": "Spain"
+  },
+  {
+    "name": "Amazon",
+    "impact": "medium",
+    "image": "amazon.png",
+    "description": "Amazon has established data centers and offices in Israel. Project Nimbus is a collaboration between Google and Amazon to provide cloud services to the Israeli government and military.",
+    "country": "United States"
+  },
+  {
+    "name": "Airbnb",
+    "impact": "very high",
+    "image": "airbnb.png",
+    "description": "Airbnb offers listings of accommodation in illegal settlements on occupied Palestinian and Syrian land.",
+    "country": "United States"
+  },
+  {
+    "name": "Booking.com",
+    "impact": "very high",
+    "image": "booking.png",
+    "description": "Through its website, Booking.com promotes properties located on occupied Palestinian and Syrian land. Properties in Israeli settlements are listed misleadingly.",
+    "country": "United States"
+  },
+  {
+    "name": "eBay",
+    "impact": "low",
+    "image": "ebay.png",
+    "description": "eBay, an American multinational e-commerce corporation, has a presence in Israel primarily through acquisition of local companies and establishment of development centers.",
+    "country": "United States"
+  },
+  {
+    "name": "Expedia Group",
+    "impact": "high",
+    "image": "expedia.png",
+    "description": "Through its travel booking websites, Expedia promotes properties located on occupied Palestinian and Syrian land via multiple platforms including Hotels.com and Trivago.",
+    "country": "United States"
+  },
+  {
+    "name": "Fiverr",
+    "impact": "high",
+    "image": "fiverr.png",
+    "description": "An online marketplace for freelance services, Fiverr was founded in Israel and has since grown globally. It connects businesses with freelancers offering digital services.",
+    "country": "Israel"
+  },
+  {
+    "name": "Monday.com",
+    "impact": "high",
+    "image": "monday.png",
+    "description": "Monday.com, a Tel Aviv-based tech firm, specializes in customizable work management software. As one of Israel's most valuable startups, it's known for Work OS platform.",
+    "country": "Israel"
+  },
+  {
+    "name": "Tabnine",
+    "impact": "high",
+    "image": "tabnine.png",
+    "description": "Tabnine is an AI-powered code completion tool developed in Israel, enhancing coding efficiency across various programming languages.",
+    "country": "Israel"
+  },
+  {
+    "name": "TripAdvisor",
+    "impact": "high",
+    "image": "tripadvisor.png",
+    "description": "Through its travel booking websites, TripAdvisor advertises hotels, resorts, restaurants and guesthouses in the occupied West Bank, occupied East Jerusalem and the occupied Syrian Golan.",
+    "country": "United States"
+  },
+  {
+    "name": "Wix.com",
+    "impact": "very high",
+    "image": "wix.png",
+    "description": "Wix is a platform that allows users to create websites. Wix encouraged its employees to create content supporting Israel's narrative in the country's conflict with Hamas militants in Gaza.",
+    "country": "Israel"
+  },
+  {
+    "name": "AXA",
+    "impact": "very high",
+    "image": "axa.png",
+    "description": "A multinational insurance company, due to its investments in certain Israeli businesses and banks that are allegedly involved in activities related to the Israel-Palestine conflict.",
+    "country": "France"
+  },
+  {
+    "name": "Bankinvest",
+    "impact": "low",
+    "image": "bankinvest.png",
+    "description": "Bankinvest has financial links to Israel's occupation of the Palestinian territories. They make loans and guarantees available to companies with activities on occupied land.",
+    "country": "Denmark"
+  },
+  {
+    "name": "BNP Paribas",
+    "impact": "high",
+    "image": "bnp.png",
+    "description": "BNP Paribas has been accused of maintaining business relationships and investments with companies implicated in the construction and sustainability of Israeli settlements.",
+    "country": "France"
+  },
+  {
+    "name": "Citibank",
+    "impact": "medium",
+    "image": "citibank.png",
+    "description": "Citibank has been alleged to have financial relationships with companies involved in military and security operations in occupied territories.",
+    "country": "United States"
+  },
+  {
+    "name": "Danske Bank",
+    "impact": "high",
+    "image": "danskebank.png",
+    "description": "Since 2018 Danske Bank has made loans and guarantees worth almost DKK 16 billion available to companies with settlement connections.",
+    "country": "Denmark"
+  },
+  {
+    "name": "HSBC",
+    "impact": "high",
+    "image": "hsbc.png",
+    "description": "Activists have alleged that HSBC had investments in companies supplying military equipment and services to Israel, contributing to the perpetuation of the Israeli occupation.",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "JPMorgan Chase",
+    "impact": "high",
+    "image": "jpmorgan.png",
+    "description": "JPMorgan faces accusations of having significant financial relationships with various Israeli companies and institutions involved in occupation activities.",
+    "country": "United States"
+  },
+  {
+    "name": "Nykredit",
+    "impact": "medium",
+    "image": "nykredit.png",
+    "description": "Nykredit has financial links to Israel's occupation of the Palestinian territories. They make loans and guarantees available to companies with activities on occupied land.",
+    "country": "Denmark"
+  },
+  {
+    "name": "Actavis Generics",
+    "impact": "medium",
+    "image": "actavis.png",
+    "description": "Actavis Generics, acquired by Teva Pharmaceutical Industries in 2016, was a global leader in generic pharmaceuticals, specializing in affordable medications.",
+    "country": "Germany"
+  },
+  {
+    "name": "Ratiopharm",
+    "impact": "medium",
+    "image": "ratiopharm.png",
+    "description": "Ratiopharm, a leading generic pharmaceutical company acquired by Teva Pharmaceutical Industries in 2010, specialized in producing affordable generic medications.",
+    "country": "Germany"
+  },
+  {
+    "name": "Teva",
+    "impact": "high",
+    "image": "teva.png",
+    "description": "Teva Pharmaceutical Industries Ltd. is an Israeli multinational pharmaceutical company headquartered in Petah Tikva, Israel. Teva operates manufacturing facilities across Israel.",
+    "country": "Israel"
+  },
+  {
+    "name": "Check Point Software",
+    "impact": "high",
+    "image": "checkpoint.png",
+    "description": "A pioneer in cybersecurity, Check Point offers extensive security solutions and has a profound footprint in global cybersecurity landscapes, originating and headquartered in Israel.",
+    "country": "Israel"
+  },
+  {
+    "name": "CyberArk",
+    "impact": "high",
+    "image": "cyberark.png",
+    "description": "CyberArk specializes in privileged access management, a critical aspect of cybersecurity. Headquartered in Israel, CyberArk has a broad international reach.",
+    "country": "Israel"
+  },
+  {
+    "name": "Imperva",
+    "impact": "low",
+    "image": "imperva.png",
+    "description": "Initially founded in Israel, now headquartered in the United States. Imperva offers cybersecurity solutions focused on protecting websites and data applications.",
+    "country": "United States"
+  },
+  {
+    "name": "McAfee",
+    "impact": "low",
+    "image": "mcafee.png",
+    "description": "A global cybersecurity company with various business interests in Israel, McAfee offers comprehensive internet security solutions.",
+    "country": "United States"
+  },
+  {
+    "name": "Radware",
+    "impact": "medium",
+    "image": "radware.png",
+    "description": "Radware is a cybersecurity firm that provides solutions to ensure the service availability of applications in physical, virtual, cloud, and software-defined data centers.",
+    "country": "Israel"
+  },
+  {
+    "name": "Varonis",
+    "impact": "medium",
+    "image": "varonis.png",
+    "description": "Co-founded in Israel and the United States. Varonis specializes in data security and analytics, focusing on protecting sensitive data and detecting insider threats.",
+    "country": "Israel"
+  },
+  {
+    "name": "Crazy Labs",
+    "impact": "medium",
+    "image": "crazylabs.png",
+    "description": "Crazy Labs is a prominent Israeli mobile game publisher headquartered in Tel Aviv. Founded in 2010, the company specializes in hyper-casual games.",
+    "country": "Israel"
+  },
+  {
+    "name": "Moon Active",
+    "impact": "medium",
+    "image": "moonactive.png",
+    "description": "Moon Active is an Israeli mobile game developer known for its popular game Coin Master. Based in Tel Aviv and founded in 2011.",
+    "country": "Israel"
+  },
+  {
+    "name": "Plarium",
+    "impact": "medium",
+    "image": "plarium.png",
+    "description": "Plarium is an Israeli game developer headquartered in Herzliya, founded in 2009. The company is renowned for its MMO strategy games like Vikings: War of Clans and Raid: Shadow Legends.",
+    "country": "Israel"
+  },
+  {
+    "name": "Playtika Holdings",
+    "impact": "high",
+    "image": "playtika.png",
+    "description": "Playtika Holding Corp. is an Israeli company that develops mobile games and applications. Uri Shahak is the son of Amnon Lipkin-Shahak, a former Chief of Staff of the Israel Defense Forces.",
+    "country": "Israel"
+  },
+  {
+    "name": "AHAVA",
+    "impact": "high",
+    "image": "ahava.png",
+    "description": "Manufactures cosmetic products using minerals from the Dead Sea. The company's production site, visitor center and main store are located in the Mitzpe Shalem settlement in the occupied Jordan Valley.",
+    "country": "Israel"
+  },
+  {
+    "name": "Caterpillar",
+    "impact": "very high",
+    "image": "cat.png",
+    "description": "Caterpillar's D9 bulldozers have been deployed in the dismantling of homes in Palestinian territories. This model was tailor-made to meet the specifications of the Israel Defense Forces.",
+    "country": "United States"
+  },
+  {
+    "name": "Disney",
+    "impact": "low",
+    "image": "disney.png",
+    "description": "Following the attacks in Israel, The Walt Disney Company is donating $2 million to organizations that are providing humanitarian relief to Israel.",
+    "country": "United States"
+  },
+  {
+    "name": "G4S",
+    "impact": "very high",
+    "image": "g4s.png",
+    "description": "G4S has provided security services, including security equipment and personnel, to businesses in the settlements in the occupied West Bank, including Modi'in Illit, Ma'ale Adumim, and the Kalia settlement.",
+    "country": "Israel"
+  },
+  {
+    "name": "L'Oréal",
+    "impact": "low",
+    "image": "loreal.png",
+    "description": "L'Oréal has faced scrutiny due to supporting Israel, particularly during conflicts involving Israel and Palestine. This includes donations of products to women serving in the Israeli Defense Forces.",
+    "country": "France"
+  },
+  {
+    "name": "Puregym",
+    "impact": "medium",
+    "image": "puregym.png",
+    "description": "PureGym has been the target of boycotts after CEO Humphrey Cobbold voiced support for UK arms sales to Israel during an appearance on BBC Question Time.",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Tempur Sealy",
+    "impact": "medium",
+    "image": "tempur.png",
+    "description": "The company develops, manufactures and markets mattresses and sleep products. Through its Israeli distributor, the company operates a branch in the Design City Complex in Mishor Adumim settlement.",
+    "country": "United States"
+  },
+  {
+    "name": "Toyota",
+    "impact": "low",
+    "image": "toyota.png",
+    "description": "Toyota Hilux Vehicles are used by the Israeli military and border police to protect illegal settlements and military bases along the West Bank, to suppress Palestinian demonstrators.",
+    "country": "Japan"
+  },
+  {
+    "name": "Unilever",
+    "impact": "medium",
+    "image": "unilever.png",
+    "description": "When Ben & Jerry's decided to stop selling in Israel, Unilever sold off the Israeli distribution rights to Avi Zinger to circumvent their decision and force Ben & Jerry's to continue selling in Israel.",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Volkswagen Group",
+    "impact": "low",
+    "image": "volkswagen.png",
+    "description": "MAN supplies the chassis for armored riot control vehicles in the service of the Israel Police. The Skunk has been widely used by Israeli forces against Palestinians.",
+    "country": "Germany"
+  },
+  {
+    "name": "Volvo Group",
+    "impact": "medium",
+    "image": "volvo.png",
+    "description": "The Volvo Group provides heavy machinery used for the demolition of Palestinian houses in the occupied West Bank and East Jerusalem, construction of Israeli settlements and construction of the Separation Wall.",
+    "country": "Sweden"
+  }
+] 
